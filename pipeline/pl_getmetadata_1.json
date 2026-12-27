@@ -16,7 +16,7 @@
 				"userProperties": [],
 				"typeProperties": {
 					"dataset": {
-						"referenceName": "DS_metadata_adls_source",
+						"referenceName": "DS_adls2_source_new",
 						"type": "DatasetReference"
 					},
 					"fieldList": [
@@ -97,7 +97,7 @@
 							},
 							"inputs": [
 								{
-									"referenceName": "2_DS_ADLS2_SOURCE_inputfile",
+									"referenceName": "DS_adls2_source_new_input",
 									"type": "DatasetReference",
 									"parameters": {
 										"pFileName": {
@@ -109,7 +109,7 @@
 							],
 							"outputs": [
 								{
-									"referenceName": "2_DS_ADLS2_SOURCE_OutputFile",
+									"referenceName": "DS_adls2_source_new_output",
 									"type": "DatasetReference",
 									"parameters": {
 										"pFileName": {
