@@ -16,7 +16,7 @@
 			"location": {
 				"type": "AzureBlobFSLocation",
 				"fileName": {
-					"value": "@dataset().pFileName",
+					"value": "dataset().pFileName",
 					"type": "Expression"
 				},
 				"folderPath": "output",

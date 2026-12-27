@@ -20,7 +20,7 @@
 					"type": "Expression"
 				},
 				"folderPath": "output",
-				"fileSystem": "source"
+				"fileSystem": "bronze"
 			},
 			"columnDelimiter": ",",
 			"escapeChar": "\\",
