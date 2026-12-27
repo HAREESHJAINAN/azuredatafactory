@@ -1,0 +1,16 @@
+{
+	"name": "Datafactoryjainu",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7ca193ea-74e1-4a68-95c8-6d6e4f49bc77",
+		"tenantId": "bac71584-bbd6-4b95-8b59-2ed9dac18cbc"
+	}
+}

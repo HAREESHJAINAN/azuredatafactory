@@ -1,0 +1,36 @@
+{
+	"name": "pl_sqlserver_database__lookup",
+	"properties": {
+		"activities": [
+			{
+				"name": "Readdatafrom_sqlserver",
+				"type": "Lookup",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"source": {
+						"type": "AzureSqlSource",
+						"sqlReaderQuery": "select * from Customers where CustomerID >2;",
+						"queryTimeout": "02:00:00",
+						"partitionOption": "None"
+					},
+					"dataset": {
+						"referenceName": "DS_sqlserver_source",
+						"type": "DatasetReference"
+					},
+					"firstRowOnly": false
+				}
+			}
+		],
+		"annotations": [],
+		"lastPublishTime": "2026-12-25T15:09:25Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}
