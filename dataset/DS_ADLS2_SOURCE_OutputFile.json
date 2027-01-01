@@ -1,5 +1,5 @@
 {
-	"name": "2_DS_ADLS2_SOURCE_OutputFile",
+	"name": "DS_ADLS2_SOURCE_OutputFile",
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "LS_ADLS_GEN2",
@@ -9,6 +9,9 @@
 			"pFileName": {
 				"type": "string"
 			}
+		},
+		"folder": {
+			"name": "Data sets_bronze"
 		},
 		"annotations": [],
 		"type": "DelimitedText",

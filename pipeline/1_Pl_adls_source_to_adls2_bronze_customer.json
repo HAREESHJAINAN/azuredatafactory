@@ -49,13 +49,13 @@
 				},
 				"inputs": [
 					{
-						"referenceName": "1_DS_ADLS2_SOURCE_customer",
+						"referenceName": "DS_ADLS2_SOURCE_customer",
 						"type": "DatasetReference"
 					}
 				],
 				"outputs": [
 					{
-						"referenceName": "1_DS_TARGET_ADLS2_BRONZE_customer",
+						"referenceName": "DS_TARGET_ADLS2_BRONZE_customer",
 						"type": "DatasetReference"
 					}
 				]

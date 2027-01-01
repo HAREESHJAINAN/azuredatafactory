@@ -1,5 +1,5 @@
 {
-	"name": "3_DS_ADLS2_SOURCE_specificFiles",
+	"name": "DS_ADLS2_SOURCE_specificFiles",
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "LS_ADLS_GEN2",
