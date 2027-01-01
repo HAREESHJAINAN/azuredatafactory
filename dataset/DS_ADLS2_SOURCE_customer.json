@@ -1,5 +1,5 @@
 {
-	"name": "1_DS_ADLS2_SOURCE_customer",
+	"name": "DS_ADLS2_SOURCE_customer",
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "LS_ADLS_GEN2",

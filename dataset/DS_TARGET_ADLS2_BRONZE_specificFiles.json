@@ -1,5 +1,5 @@
 {
-	"name": "3_DS_TARGET_ADLS2_BRONZE_specificFiles",
+	"name": "DS_TARGET_ADLS2_BRONZE_specificFiles",
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "LS_ADLS_GEN2",

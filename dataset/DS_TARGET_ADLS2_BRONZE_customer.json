@@ -1,5 +1,5 @@
 {
-	"name": "1_DS_TARGET_ADLS2_BRONZE_customer",
+	"name": "DS_TARGET_ADLS2_BRONZE_customer",
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "LS_ADLS_GEN2",
