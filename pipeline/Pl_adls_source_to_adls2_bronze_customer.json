@@ -1,9 +1,9 @@
 {
-	"name": "2_Pl_adls_source_to_adls2_bronze_allfiles",
+	"name": "Pl_adls_source_to_adls2_bronze_customer",
 	"properties": {
 		"activities": [
 			{
-				"name": "cp_adls2_source_to_adls2-bronze_all files",
+				"name": "cp_adls2_source_to_adls2-bronze",
 				"type": "Copy",
 				"dependsOn": [],
 				"policy": {
@@ -20,8 +20,6 @@
 						"storeSettings": {
 							"type": "AzureBlobFSReadSettings",
 							"recursive": true,
-							"wildcardFolderPath": "Files",
-							"wildcardFileName": "*",
 							"enablePartitionDiscovery": false
 						},
 						"formatSettings": {
@@ -51,20 +49,20 @@
 				},
 				"inputs": [
 					{
-						"referenceName": "DS_ADLS2_SOURCE_allfiles",
+						"referenceName": "DS_ADLS2_SOURCE_customer",
 						"type": "DatasetReference"
 					}
 				],
 				"outputs": [
 					{
-						"referenceName": "DS_TARGET_ADLS2_BRONZE_allFiles",
+						"referenceName": "DS_TARGET_ADLS2_BRONZE_customer",
 						"type": "DatasetReference"
 					}
 				]
 			}
 		],
 		"annotations": [],
-		"lastPublishTime": "2026-12-25T15:12:10Z"
+		"lastPublishTime": "2026-12-25T15:11:18Z"
 	},
 	"type": "Microsoft.DataFactory/factories/pipelines"
 }
