@@ -1,5 +1,5 @@
 {
-	"name": "2_Pl_adls_source_to_adls2_bronze_allfiles",
+	"name": "Pl_adls_source_to_adls2_bronze_allfiles",
 	"properties": {
 		"activities": [
 			{

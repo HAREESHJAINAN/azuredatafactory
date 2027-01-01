@@ -1,5 +1,5 @@
 {
-	"name": "1_Pl_adls_source_to_adls2_bronze_customer",
+	"name": "Pl_adls_source_to_adls2_bronze_customer",
 	"properties": {
 		"activities": [
 			{
