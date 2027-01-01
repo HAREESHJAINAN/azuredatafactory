@@ -51,13 +51,13 @@
 				},
 				"inputs": [
 					{
-						"referenceName": "2_DS_ADLS2_SOURCE_allfiles",
+						"referenceName": "DS_ADLS2_SOURCE_allfiles",
 						"type": "DatasetReference"
 					}
 				],
 				"outputs": [
 					{
-						"referenceName": "2_DS_TARGET_ADLS2_BRONZE_allFiles",
+						"referenceName": "DS_TARGET_ADLS2_BRONZE_allFiles",
 						"type": "DatasetReference"
 					}
 				]

@@ -1,5 +1,5 @@
 {
-	"name": "2_DS_ADLS2_SOURCE_allfiles",
+	"name": "DS_ADLS2_SOURCE_specificFiles",
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "LS_ADLS_GEN2",
@@ -10,7 +10,6 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"folderPath": "Files",
 				"fileSystem": "source"
 			},
 			"columnDelimiter": ",",

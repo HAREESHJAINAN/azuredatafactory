@@ -1,5 +1,5 @@
 {
-	"name": "1_DS_ADLS2_SOURCE_customer",
+	"name": "DS_ADLS2_SOURCE_allfiles",
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "LS_ADLS_GEN2",
@@ -10,7 +10,7 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"fileName": "customer.csv",
+				"folderPath": "Files",
 				"fileSystem": "source"
 			},
 			"columnDelimiter": ",",
