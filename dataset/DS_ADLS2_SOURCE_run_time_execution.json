@@ -6,7 +6,7 @@
 			"type": "LinkedServiceReference"
 		},
 		"parameters": {
-			"pFileName": {
+			"dsFileName": {
 				"type": "string"
 			}
 		},
@@ -16,7 +16,7 @@
 			"location": {
 				"type": "AzureBlobFSLocation",
 				"fileName": {
-					"value": "@dataset().pFileName",
+					"value": "@dataset().dsFileName",
 					"type": "Expression"
 				},
 				"fileSystem": "source"
