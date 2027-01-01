@@ -50,58 +50,17 @@
 				"inputs": [
 					{
 						"referenceName": "DS_ADLS2_SOURCE_run_time_execution",
-						"type": "DatasetReference",
-						"parameters": {
-							"pFileName": {
-								"value": "@pipeline().parameters.pFileName",
-								"type": "Expression"
-							}
-						}
+						"type": "DatasetReference"
 					}
 				],
 				"outputs": [
 					{
 						"referenceName": "DS_TARGET_ADLS2_BRONZE_runtime_execuation",
-						"type": "DatasetReference",
-						"parameters": {
-							"pFileName": {
-								"value": "@pipeline().parameters.pFileName",
-								"type": "Expression"
-							}
-						}
+						"type": "DatasetReference"
 					}
 				]
-			},
-			{
-				"name": "Set variable1",
-				"type": "SetVariable",
-				"dependsOn": [
-					{
-						"activity": "Copy data1",
-						"dependencyConditions": [
-							"Succeeded"
-						]
-					}
-				],
-				"policy": {
-					"secureOutput": false,
-					"secureInput": false
-				},
-				"userProperties": [],
-				"typeProperties": {
-					"variableName": "StatusMessage",
-					"value": {
-						"value": "@activity('Copy data1').output",
-						"type": "Expression"
-					}
-				}
 			}
 		],
-		"parameters": {
-			"pFileName": {
-				"type": "string"
-			}
-		},
 		"variables": {
 			"StatusMessage": {
 				"type": "String",

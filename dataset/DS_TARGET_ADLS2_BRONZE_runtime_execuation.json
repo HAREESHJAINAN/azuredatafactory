@@ -6,7 +6,7 @@
 			"type": "LinkedServiceReference"
 		},
 		"parameters": {
-			"pFileName": {
+			"dsFileName": {
 				"type": "string"
 			}
 		},
